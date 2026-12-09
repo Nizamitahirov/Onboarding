@@ -2,6 +2,8 @@
 
 İşçinin müqavilə imzaladığı gündən (pre-boarding, −14 gün) 180-ci gününə qədər bütün səyahətini bir platformada idarə edən statik veb tətbiq. Tam təsvir: [`SPEC-2.md`](SPEC-2.md).
 
+**Yeni modul — Məzuniyyətlərin idarə edilməsi (Vacation Management):** tam spesifikasiya [`SPEC.md`](SPEC.md)-dədir.
+
 - **Build yoxdur:** HTML + CSS + JavaScript (ES modules), Vue 3 (CDN), Firebase v10 modular SDK (CDN, istəyə bağlı).
 - **Demo rejim:** `js/firebase-config.js` boşdursa, data brauzerin `localStorage`-ində saxlanılır və ilk açılışda nümunə data (10 işçi) avtomatik yüklənir.
 - **Dillər:** AZ (əsas) / EN. **Tema:** Light / Dark.
